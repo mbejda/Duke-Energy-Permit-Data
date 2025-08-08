@@ -1,0 +1,17 @@
+{
+    "name": "milos/cdata",
+    "autoload": {
+        "psr-4": {
+            "Milos\\Cdata\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Milos Bejda",
+            "email": "not.milos.bejda@gmail.com"
+        }
+    ],
+    "require": {
+        "phpoffice/phpspreadsheet": "^4.5"
+    }
+}
